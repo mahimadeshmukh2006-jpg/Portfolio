@@ -1,54 +1,235 @@
 
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
-    background-color: #10101a;
+    background: #101018;
     color: white;
-    font-family: Arial, sans-serif;
-    padding: 40px;
+    font-family: 'DM Sans', sans-serif;
 }
 
-header {
-    text-align: center;
-    padding: 30px;
+/* NAVBAR */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
 }
 
-header h1 {
+.logo {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 30px;
+    font-weight: 700;
+    color: white;
+    text-decoration: none;
+}
+
+.logo span {
     color: #b69cff;
-    font-size: 42px;
 }
 
-header p {
-    color: #c5c5d5;
-    margin-top: 12px;
+.nav-links {
+    display: flex;
+    gap: 35px;
 }
 
-main {
-    max-width: 700px;
-    margin: 100px auto;
-    text-align: center;
+.nav-links a {
+    color: #c4c0d0;
+    text-decoration: none;
+    transition: 0.3s;
 }
 
-main h2 {
-    font-size: 35px;
+.nav-links a:hover {
+    color: #b69cff;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 12%;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background: #8054ce;
+    filter: blur(180px);
+    opacity: 0.2;
+    right: 10%;
+    top: 15%;
+    z-index: -1;
+}
+
+.hero-content {
+    max-width: 600px;
+    animation: slideUp 1s ease;
+}
+
+.intro {
+    color: #b69cff;
+    letter-spacing: 5px;
     margin-bottom: 20px;
 }
 
-main p {
-    color: #b8b8c8;
-    line-height: 1.8;
+.hero h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(55px, 8vw, 90px);
+    line-height: 1.05;
+    margin-bottom: 20px;
 }
 
-button {
-    margin-top: 30px;
-    padding: 14px 28px;
+.hero h1 span {
+    color: #b69cff;
+}
+
+.hero h2 {
+    font-size: 23px;
+    color: #d0cddd;
+    margin-bottom: 20px;
+}
+
+#typing {
+    color: #b69cff;
+}
+
+.description {
+    color: #aaa6b7;
+    line-height: 1.8;
+    max-width: 450px;
+}
+
+.hero-btn {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 15px 28px;
     background: #b69cff;
-    color: #10101a;
-    border: none;
+    color: #101018;
     border-radius: 30px;
-    cursor: pointer;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 25px #b69cff66;
+}
+
+/* MONOGRAM */
+
+.monogram {
+    text-align: center;
+    animation: float 4s ease-in-out infinite;
+}
+
+.monogram-circle {
+    width: 260px;
+    height: 260px;
+    border: 2px solid #b69cff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 95px;
+    font-weight: 700;
+    color: #d3bdff;
+    background: radial-gradient(circle, #37264f, #17131f);
+    box-shadow: 0 0 50px #9c70ed55;
+}
+
+.monogram p {
+    margin-top: 20px;
+    color: #b69cff;
+    letter-spacing: 5px;
+    font-size: 12px;
+}
+
+.scroll-text {
+    position: absolute;
+    bottom: 25px;
+    left: 12%;
+    color: #817b91;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+/* ANIMATIONS */
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 20px 6%;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 65px 7%;
+        gap: 55px;
+    }
+
+    .description {
+        margin: auto;
+    }
+
+    .monogram-circle {
+        width: 190px;
+        height: 190px;
+        font-size: 70px;
+    }
+
+    .scroll-text {
+        display: none;
+    }
 }
