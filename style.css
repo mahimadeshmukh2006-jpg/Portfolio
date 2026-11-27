@@ -430,6 +430,8 @@ body {
     font-size: 12px;
 }
 
+/* SKILLS RESPONSIVE */
+
 @media (max-width: 900px) {
     .skills-grid {
         grid-template-columns: repeat(2, 1fr);
@@ -447,5 +449,244 @@ body {
 
     .skill-card {
         padding: 20px 15px;
+    }
+}
+
+/* WORK SECTION */
+
+.work {
+    padding: 110px 12%;
+    background: #14131e;
+}
+
+.work-intro {
+    color: #aaa6b7;
+    max-width: 550px;
+    line-height: 1.8;
+    margin-top: -30px;
+    margin-bottom: 40px;
+}
+
+.work-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.work-card {
+    background: #1c1a29;
+    border: 1px solid #393148;
+    border-radius: 20px;
+    padding: 35px;
+    transition: 0.35s;
+}
+
+.work-card:hover {
+    transform: translateY(-8px);
+    border-color: #b69cff;
+    box-shadow: 0 10px 35px #9c70ed22;
+}
+
+.project-number {
+    color: #b69cff;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.work-card h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 24px;
+    margin: 25px 0 15px;
+}
+
+.work-card p {
+    color: #aaa6b7;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.project-tags span {
+    padding: 8px 12px;
+    border: 1px solid #6d578e;
+    color: #cbb7f4;
+    border-radius: 20px;
+    font-size: 11px;
+}
+
+.project-link {
+    display: inline-block;
+    margin-top: 25px;
+    color: #b69cff;
+    font-size: 13px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .work {
+        padding: 80px 7%;
+    }
+
+    .work-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .work-card {
+        padding: 25px;
+    }
+}
+
+/* CONTACT SECTION */
+
+.contact {
+    padding: 110px 12%;
+    background: #101018;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    background: #1c1a29;
+    border: 1px solid #393148;
+    border-radius: 22px;
+    padding: 45px;
+}
+
+.contact-content {
+    max-width: 500px;
+}
+
+.contact-content h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 28px;
+    margin-bottom: 18px;
+}
+
+.contact-content p {
+    color: #aaa6b7;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.contact-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 25px;
+    background: #b69cff;
+    color: #101018;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.contact-btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 25px #b69cff66;
+}
+
+.contact-links {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-links a {
+    color: #cbb7f4;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.contact-links a:hover {
+    color: white;
+    transform: translateX(5px);
+}
+
+/* CONTACT RESPONSIVE */
+
+@media (max-width: 768px) {
+    .contact {
+        padding: 80px 7%;
+    }
+
+    .contact-container {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 28px;
+    }
+}
+
+/* FOOTER SECTION */
+
+.footer {
+    padding: 55px 12% 25px;
+    background: #14131e;
+    text-align: center;
+    border-top: 1px solid #393148;
+}
+
+.footer-logo {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: white;
+    text-decoration: none;
+}
+
+.footer-logo span {
+    color: #b69cff;
+}
+
+.footer > p {
+    color: #aaa6b7;
+    font-size: 13px;
+    margin: 15px 0 25px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+.footer-links a {
+    color: #aaa6b7;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #b69cff;
+}
+
+.footer-bottom {
+    border-top: 1px solid #393148;
+    padding-top: 22px;
+    color: #817b91;
+    font-size: 12px;
+}
+
+/* FOOTER RESPONSIVE */
+
+@media (max-width: 768px) {
+    .footer {
+        padding: 45px 7% 20px;
+    }
+
+    .footer-links {
+        gap: 15px;
     }
 }
