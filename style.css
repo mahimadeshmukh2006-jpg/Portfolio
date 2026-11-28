@@ -690,3 +690,29 @@ body {
         gap: 15px;
     }
 }
+.resume-btn {
+    display: inline-block;
+    margin-top: 18px;
+    margin-left: 12px;
+    padding: 14px 25px;
+    border: 1px solid #a78bfa;
+    border-radius: 8px;
+    color: #c4b5fd;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.resume-btn:hover {
+    background: #a78bfa;
+    color: #101018;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(167, 139, 250, 0.25);
+}
+
+@media (max-width: 768px) {
+    .resume-btn {
+        margin-left: 0;
+        margin-top: 15px;
+    }
+}
